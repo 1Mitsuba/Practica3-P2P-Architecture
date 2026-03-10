@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "username": "maria",
+      "password": "maria123",
+      "displayName": "María García",
+      "avatar": "👩‍💻"
+    },
+    {
+      "id": "user2",
+      "username": "juan",
+      "password": "juan123",
+      "displayName": "Juan Pérez",
+      "avatar": "👨‍💼"
+    },
+    {
+      "id": "user3",
+      "username": "admin",
+      "password": "admin123",
+      "displayName": "Administrador",
+      "avatar": "👨‍🎓"
+    }
+  ]
+}

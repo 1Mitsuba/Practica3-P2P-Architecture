@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrucciones - P2P To-Do List</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 1rem;
+            padding: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #4f46e5;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        
+        h2 {
+            color: #4f46e5;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            color: #6b7280;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        p {
+            color: #374151;
+            margin-bottom: 1rem;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+            color: #374151;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.2s;
+        }
+        
+        .btn:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+        }
+        
+        .code {
+            background: #f3f4f6;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        
+        .highlight {
+            background: #fef3c7;
+            padding: 0.2rem 0.4rem;
+            border-radius: 0.25rem;
+            font-weight: 600;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            background: #f9fafb;
+            border-radius: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .emoji {
+            font-size: 1.5rem;
+        }
+        
+        .alert {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+        
+        .success {
+            background: #d1fae5;
+            border-left-color: #10b981;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Instrucciones de Uso</h1>
+        <p class="subtitle">P2P To-Do List con Arquitectura Peer-to-Peer</p>
+        
+        <div class="alert success">
+            <strong>✅ ¡La aplicación está lista para usar!</strong><br>
+            Todo el código ha sido implementado siguiendo principios SOLID y arquitectura P2P.
+        </div>
+        
+        <h2>🚀 Cómo Ejecutar</h2>
+        
+        <h3>Opción 1: Live Server (Recomendado)</h3>
+        <ol>
+            <li>Si usas <strong>Visual Studio Code</strong>, instala la extensión "Live Server"</li>
+            <li>Haz clic derecho en <code>index.html</code></li>
+            <li>Selecciona "Open with Live Server"</li>
+            <li>La aplicación se abrirá automáticamente en tu navegador</li>
+        </ol>
+        
+        <h3>Opción 2: Python HTTP Server</h3>
+        <div class="code">
+            # En PowerShell, dentro de la carpeta del proyecto:<br>
+            python -m http.server 8000<br>
+            <br>
+            # Luego abre en el navegador:<br>
+            http://localhost:8000
+        </div>
+        
+        <h3>Opción 3: Abrir directamente</h3>
+        <ol>
+            <li>Simplemente haz doble clic en <code>index.html</code></li>
+            <li><strong>Nota:</strong> Algunos navegadores pueden tener restricciones con módulos ES6</li>
+        </ol>
+        
+        <a href="index.html" class="btn">🚀 Abrir Aplicación Ahora</a>
+        
+        <h2>🧪 Probar la Arquitectura P2P</h2>
+        
+        <div class="alert">
+            <strong>💡 Experimenta la sincronización en tiempo real:</strong>
+        </div>
+        
+        <ol>
+            <li>Abre la aplicación en <strong>dos pestañas diferentes</strong> del navegador</li>
+            <li>En la <strong>pestaña 1</strong>, crea una nueva tarea: 
+                <span class="highlight">"Probar P2P"</span>
+            </li>
+            <li>Observa cómo aparece <strong>instantáneamente</strong> en la <strong>pestaña 2</strong> ✨</li>
+            <li>Marca la tarea como completada en la pestaña 2</li>
+            <li>Verás el cambio reflejado en <strong>todas las pestañas abiertas</strong></li>
+        </ol>
+        
+        <h2>✨ Características Implementadas</h2>
+        
+        <div class="feature">
+            <span class="emoji">✅</span>
+            <strong>Crear tareas:</strong> Escribe y presiona Enter o clic en "Agregar"
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">☑️</span>
+            <strong>Completar tareas:</strong> Haz clic en el checkbox
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">🗑️</span>
+            <strong>Eliminar tareas:</strong> Botón de basura en cada tarea
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">🔍</span>
+            <strong>Filtrar:</strong> Todas / Activas / Completadas
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">🧹</span>
+            <strong>Limpiar completadas:</strong> Elimina todas las tareas completadas
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">🔄</span>
+            <strong>Sincronización P2P:</strong> Actualizaciones en tiempo real entre peers
+        </div>
+        
+        <div class="feature">
+            <span class="emoji">📊</span>
+            <strong>Estadísticas:</strong> Contador de tareas por categoría
+        </div>
+        
+        <h2>🏗️ Arquitectura Implementada</h2>
+        
+        <h3>Principios SOLID ✅</h3>
+        <ul>
+            <li><strong>S</strong>ingle Responsibility - Cada clase tiene una única responsabilidad</li>
+            <li><strong>O</strong>pen/Closed - Abierto para extensión, cerrado para modificación</li>
+            <li><strong>L</strong>iskov Substitution - Las implementaciones son intercambiables</li>
+            <li><strong>I</strong>nterface Segregation - Interfaces específicas y cohesivas</li>
+            <li><strong>D</strong>ependency Inversion - Dependencias mediante abstracciones</li>
+        </ul>
+        
+        <h3>Patrones de Diseño 🎨</h3>
+        <ul>
+            <li>Repository Pattern (Acceso a datos)</li>
+            <li>Service Layer (Lógica de negocio)</li>
+            <li>Dependency Injection (Inyección de dependencias)</li>
+            <li>Observer Pattern (Sincronización P2P)</li>
+            <li>Singleton (Configuración única)</li>
+            <li>MVC (Model-View-Controller)</li>
+        </ul>
+        
+        <h2>📁 Estructura del Proyecto</h2>
+        <div class="code">
+Practica_3-4/<br>
+├── index.html              → Interfaz principal<br>
+├── css/<br>
+│   └── styles.css          → Estilos<br>
+├── js/<br>
+│   ├── main.js             → Punto de entrada<br>
+│   ├── config/             → Configuración<br>
+│   ├── interfaces/         → Abstracciones (SOLID)<br>
+│   ├── repositories/       → Acceso a datos<br>
+│   ├── services/           → Lógica de negocio + P2P<br>
+│   └── controllers/        → Coordinación UI<br>
+├── README.md               → Documentación general<br>
+├── ARQUITECTURA.md         → Documentación técnica<br>
+└── INSTRUCCIONES.html      → Este archivo
+        </div>
+        
+        <h2>📚 Documentación Adicional</h2>
+        <ul>
+            <li><strong>README.md</strong> - Información general y características</li>
+            <li><strong>ARQUITECTURA.md</strong> - Detalles técnicos de SOLID y P2P</li>
+            <li><strong>Código fuente</strong> - Todos los archivos están documentados con comentarios</li>
+        </ul>
+        
+        <h2>🔧 Configuración de Supabase</h2>
+        <div class="alert">
+            <strong>✅ Ya está configurado</strong><br>
+            La aplicación ya tiene las credenciales de Supabase configuradas y lista para usar.
+        </div>
+        
+        <h2>❓ Solución de Problemas</h2>
+        
+        <h3>No se cargan los módulos ES6</h3>
+        <p>Debes ejecutar la aplicación desde un servidor HTTP (Live Server o Python), no directamente desde el sistema de archivos.</p>
+        
+        <h3>No se conecta a Supabase</h3>
+        <ol>
+            <li>Verifica tu conexión a internet</li>
+            <li>Abre la consola del navegador (F12) para ver errores</li>
+            <li>Asegúrate de que Supabase CDN esté accesible</li>
+        </ol>
+        
+        <h3>No se sincronizan los peers</h3>
+        <p>Verifica el indicador de conexión en la parte superior. Debe mostrar "Conectado como Peer" con un punto verde pulsante.</p>
+        
+        <h2>🎯 Próximos Pasos</h2>
+        <ol>
+            <li>✅ Ejecutar la aplicación</li>
+            <li>✅ Probar la sincronización P2P</li>
+            <li>📖 Leer la documentación técnica en ARQUITECTURA.md</li>
+            <li>🔍 Explorar el código fuente</li>
+            <li>🚀 Extender con nuevas funcionalidades</li>
+        </ol>
+        
+        <div class="alert success" style="margin-top: 2rem;">
+            <strong>🎉 ¡Todo listo!</strong><br>
+            Tu aplicación P2P To-Do List con arquitectura SOLID está completamente funcional.
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="btn">🚀 Ir a la Aplicación</a>
+        </div>
+    </div>
+</body>
+</html>

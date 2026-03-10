@@ -1,0 +1,31 @@
+# Ignorar archivos del sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Ignorar carpetas de IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Ignorar archivos de configuración local
+.env
+.env.local
+.env.*.local
+
+# Ignorar node_modules si se usa npm/nodejs en el futuro
+node_modules/
+package-lock.json
+yarn.lock
+
+# Ignorar archivos de build si se agregan
+dist/
+build/
+*.log
+
+# Ignorar archivos temporales
+*.tmp
+.cache/

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P To-Do List - Arquitectura Peer-to-Peer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="header-left">
+                    <h1>📝 P2P To-Do List</h1>
+                    <p class="subtitle">Arquitectura Peer-to-Peer con Supabase</p>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <span class="user-avatar" id="userAvatar">👤</span>
+                        <div class="user-details">
+                            <span class="user-name" id="userName">Usuario</span>
+                            <button class="btn-logout" id="logoutBtn" title="Cerrar sesión">
+                                🚪 Salir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="peer-status">
+                <span class="status-indicator" id="peerStatus"></span>
+                <span id="peerCount">Conectando...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="add-task-section">
+                <form id="todoForm" class="todo-form">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        placeholder="¿Qué necesitas hacer?" 
+                        maxlength="200"
+                        required
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="btn-add">
+                        <span>+</span> Agregar
+                    </button>
+                </form>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    Todas <span class="count" id="countAll">0</span>
+                </button>
+                <button class="filter-btn" data-filter="active">
+                    Activas <span class="count" id="countActive">0</span>
+                </button>
+                <button class="filter-btn" data-filter="completed">
+                    Completadas <span class="count" id="countCompleted">0</span>
+                </button>
+            </div>
+
+            <div class="todos-list" id="todosList">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando tareas...</p>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="clearCompleted" class="btn-clear">
+                    🗑️ Limpiar completadas
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="sync-info">
+                <span id="syncStatus">🔄 Sincronizado</span>
+                <span id="lastUpdate"></span>
+            </div>
+            <p class="architecture-info">
+                🌐 Arquitectura P2P: Cada cliente es un peer que se sincroniza en tiempo real
+            </p>
+        </footer>
+    </div>
+
+    <!-- Supabase Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <!-- Módulos de la aplicación -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
